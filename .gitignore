@@ -1,0 +1,21 @@
+# Só o CÓDIGO vai para o GitHub. Os dados (caminhadas, comentários, screenshots, notas)
+# ficam fora: são grandes e alguns têm informação das contas de pesquisa.
+# Regra: ignora tudo e libera só o que está listado com "!".
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/code/
+/code/*
+!/code/*.py
+/code/temp*.py
+
+# Nunca, mesmo se as regras acima mudarem: credenciais das contas, proxies, a chave
+# dos pseudônimos e o cache de comentários
+**/account_cookies/
+**/perfis.json
+**/proxies.json
+**/chave_hmac.key
+**/comentarios/
+**/__pycache__/
+*.pyc

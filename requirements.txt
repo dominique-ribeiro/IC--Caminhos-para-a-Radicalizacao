@@ -1,0 +1,19 @@
+# Python 3.11. Também: Google Chrome instalado (o undetected-chromedriver usa o Chrome da máquina).
+selenium
+undetected-chromedriver
+google-api-python-client
+yt-dlp
+youtube-transcript-api
+faster-whisper
+psutil
+urllib3
+numpy
+scipy
+matplotlib
+networkx
+igraph
+leidenalg
+torch
+transformers
+huggingface_hub
+lingua-language-detector
