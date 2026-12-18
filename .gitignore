@@ -8,7 +8,10 @@
 !/code/
 /code/*
 !/code/*.py
-/code/temp*.py
+!/code/*/
+/code/*/*
+!/code/*/*.py
+/code/**/temp*.py
 
 # Nunca, mesmo se as regras acima mudarem: credenciais das contas, proxies, a chave
 # dos pseudônimos e o cache de comentários

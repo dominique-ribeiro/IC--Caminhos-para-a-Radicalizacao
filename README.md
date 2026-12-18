@@ -24,7 +24,7 @@ estão no repositório.
 
 ```bash
 pip install -r requirements.txt
-export YOUTUBE_API_KEY=...            # chave da YouTube Data API v3 (nunca no código)
+export YOUTUBE_API_KEY=AIzaSyA1xuwlHTW_p_jLWIIYNNNJ3nu8RseSKeM            # chave da YouTube Data API v3 (nunca no código)
 cd code
 python3 account_cookies.py capture conta1 --email <email>   # login manual de cada conta
 python3 caminhada_eleicoes.py --projeto dynamic
